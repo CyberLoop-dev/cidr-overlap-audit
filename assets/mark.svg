@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120" viewBox="0 0 320 120" role="img" aria-label="CIDR Overlap Audit">
+<rect width="320" height="120" rx="18" fill="#111827"/>
+<path d="M22 86 L72 34 L122 86 L172 34 L222 86 L272 34" fill="none" stroke="#0F766E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="272" cy="34" r="10" fill="#F59E0B"/>
+<text x="160" y="108" text-anchor="middle" fill="#F9FAFB" font-family="sans-serif" font-size="12">CIDR OVERLAP AUDIT</text></svg>
